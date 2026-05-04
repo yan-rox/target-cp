@@ -1,6 +1,9 @@
 # Only allow these file types to be committed
-*.cpp
-*.c
-*.h
-*.txt
-.md
+*
+!*/
+!*.cpp
+!*.c
+!*.h
+!*.txt
+!*.md
+!.gitignore
